@@ -1,4 +1,4 @@
-package com.shopsphere.aicodereviewprocess.persistence.Entity;
+package com.ReviewAgent.aicodereviewprocess.domain.Entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

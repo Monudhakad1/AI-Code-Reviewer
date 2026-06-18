@@ -1,4 +1,4 @@
-package com.shopsphere.aicodereviewprocess.domain.DTO;
+package com.ReviewAgent.aicodereviewprocess.domain.DTO;
 
 import java.time.LocalDateTime;
 

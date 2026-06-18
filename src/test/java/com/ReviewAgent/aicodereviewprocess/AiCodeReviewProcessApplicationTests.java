@@ -1,4 +1,4 @@
-package com.shopsphere.aicodereviewprocess;
+package com.ReviewAgent.aicodereviewprocess;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

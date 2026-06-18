@@ -1,6 +1,6 @@
-package com.shopsphere.aicodereviewprocess.persistence.Repository;
+package com.ReviewAgent.aicodereviewprocess.Repository;
 
-import com.shopsphere.aicodereviewprocess.persistence.Entity.ReviewEntity;
+import com.ReviewAgent.aicodereviewprocess.domain.Entity.ReviewEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
